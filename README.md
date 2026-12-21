@@ -14,6 +14,11 @@ I am applying for a master's degree in computer science and AI in Japan.
 AI for drones and other devices that have to understand the world around them: speech, sound, images and video, and an answer by voice or text.
 My projects below are steps in this direction: retrieval and evaluation of search systems, data pipelines.
 
+## About these repositories
+
+These projects were written over the years of my studies and in my own time: university courses, self-study (CS50, LeetCode) and personal projects.
+I cleaned them up, translated them to English, wrote the documentation and uploaded them to this new account all at once,
+so the commit dates show the upload, not when the work was done.
 ## Projects
 
 | Project | What it is |
