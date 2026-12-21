@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Pete ^_^
 
-<!--
-**pete-chernavskii/pete-chernavskii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business IT student at NITU MISIS (Moscow) and a former system and business analyst.
+I am applying for a master's degree in computer science and AI in Japan.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- I worked for about one year and two months as a **system and business analyst** at an insurance company: requirements, data analysis with Python and SQL, documentation in Confluence, tasks in Jira.
+- I like turning data into something that works end to end: collecting it, storing it, processing it, and checking the result honestly.
+- English: IELTS 7.0. GRE General scheduled for 7 January 2027.
+
+## What I want to work on
+
+AI for drones and other devices that have to understand the world around them: speech, sound, images and video, and an answer by voice or text.
+My projects below are steps in this direction: retrieval and evaluation of search systems, data pipelines.
+
+## Projects
+
+| Project | What it is |
+|---|---|
+| [lakehouse-weather-platform](https://github.com/pete-chernavskii/lakehouse-weather-platform) | A data platform: Open-Meteo API, Kafka, Spark, Delta Lake (bronze, silver, gold), data marts, Airflow, and an AI agent that answers questions with SQL. Docker. |
+| [hybrid-search-eval](https://github.com/pete-chernavskii/hybrid-search-eval) | A toolkit to compare BM25, embeddings and hybrid search (RRF), with bootstrap intervals, a refusal threshold, cited answers, noisy voice queries and a SciFact benchmark. |
+| [music-player-coursework](https://github.com/pete-chernavskii/music-player-coursework) | A Windows desktop music library with SQLite and charts (C#, Windows Forms). |
+| [maze-game](https://github.com/pete-chernavskii/maze-game) | A console maze game with three difficulty levels and a secret exit (C#). |
+| [cs50-problem-sets](https://github.com/pete-chernavskii/cs50-problem-sets) | Problem sets 2 to 5 of CS50 in C: ciphers, voting systems, sorting, image filters, file recovery, a spell checker. |
+| [leetcode-solutions](https://github.com/pete-chernavskii/leetcode-solutions) | LeetCode problems 1 to 96 in Python. |
+
+## Tools
+
+**Languages:** Python, SQL, C, C#
+
+**Data and ML:** pandas, NumPy, scikit-learn, sentence-transformers, Spark, Kafka, Delta Lake, DuckDB
+
+**Engineering:** Docker, Airflow, FastAPI, Git, Jira, Confluence
+
+## Contact
+
+- Email: pete.chernavskiy [at] gmail [dot] com
