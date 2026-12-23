@@ -1,4 +1,4 @@
-# Hi, I'm Pete ^_^
+# I'm Pete ^_^
 
 Business IT student at NITU MISIS (Moscow) and a former system and business analyst.
 I am applying for a master's degree in computer science and AI in Japan.
